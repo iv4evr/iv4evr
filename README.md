@@ -1,4 +1,4 @@
-<p align="center"> <img alt="pink" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e01de6d1-7c6b-44de-acef-cc42e089d458/d8ec4rd-409c4318-a2c5-403e-a0d7-3caec152663c.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lMDFkZTZkMS03YzZiLTQ0ZGUtYWNlZi1jYzQyZTA4OWQ0NTgvZDhlYzRyZC00MDljNDMxOC1hMmM1LTQwM2UtYTBkNy0zY2FlYzE1MjY2M2MuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JLL2ocirLTve8-SzCet1k3iBiIxR5DEYvNeKCl67Dwo">
+<p align="center"> <img alt="pink" src="https://i.makeagif.com/media/4-13-2016/Ws5P6c.gif">
 <p align="center"><img alt="left" src="https://github.com/user-attachments/assets/4c32cec3-fe38-4942-b744-eccc10eab4cb" />
 <img alt="trolls-band-together" src="https://i.gifer.com/4kXi.gif" /> <img alt="right" src="https://github.com/user-attachments/assets/60a6dc71-1da8-47b7-ac3e-8f90d8dde4f0" />
 
